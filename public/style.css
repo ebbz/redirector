@@ -1,0 +1,154 @@
+:root {
+    color-scheme: light;
+    font: 16px/1.5 system-ui, sans-serif;
+    color: #17212b;
+    background: #f3f5f7;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+}
+
+.container,
+.panel {
+    margin: 2rem auto;
+    width: min(100% - 2rem, 960px);
+}
+
+.panel {
+    padding: 1.5rem;
+    background: #fff;
+    border: 1px solid #d8dee5;
+    border-radius: 0.6rem;
+}
+
+.narrow {
+    max-width: 420px;
+}
+
+.topbar,
+.actions {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+}
+
+h1,
+h2,
+p {
+    margin-top: 0;
+}
+
+label {
+    display: block;
+    margin: 1rem 0;
+    font-weight: 600;
+}
+
+input {
+    display: block;
+    width: 100%;
+    margin-top: 0.35rem;
+    padding: 0.65rem;
+    border: 1px solid #9aa8b5;
+    border-radius: 0.35rem;
+    font: inherit;
+}
+
+button,
+.button {
+    display: inline-block;
+    padding: 0.6rem 1rem;
+    border: 0;
+    border-radius: 0.35rem;
+    background: #155eef;
+    color: #fff;
+    font: inherit;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.secondary {
+    background: #e8edf2;
+    color: #17212b;
+}
+
+.message,
+.hint {
+    padding: 0.8rem 1rem;
+    border-radius: 0.35rem;
+}
+
+.error {
+    background: #fff0ef;
+    color: #8e1b14;
+}
+
+.success {
+    background: #eaf7ed;
+    color: #155c2b;
+}
+
+.hint {
+    background: #eaf1ff;
+}
+
+.table-wrap {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th,
+td {
+    padding: 0.7rem;
+    border-bottom: 1px solid #d8dee5;
+    text-align: left;
+    vertical-align: top;
+}
+
+.url {
+    overflow-wrap: anywhere;
+}
+
+td.actions {
+    white-space: nowrap;
+}
+
+.actions form {
+    display: inline;
+}
+
+.link {
+    padding: 0;
+    background: none;
+    color: #155eef;
+    text-decoration: underline;
+}
+
+.danger {
+    color: #a32118;
+}
+
+@media (max-width: 600px) {
+    .topbar {
+        align-items: flex-start;
+    }
+
+    .container,
+    .panel {
+        width: min(100% - 1rem, 960px);
+    }
+
+    .panel {
+        padding: 1rem;
+    }
+}
